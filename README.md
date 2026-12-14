@@ -45,6 +45,3 @@ O *jailbreak* abre diversas possibilidades para usuários interessados em person
 
 ---
 
-### Contato
-- **GitHub:** [github.com/tutuklgnd](https://github.com/tutuklgnd)
-- **LinkedIn:** [linkedin.com/in/antoarm](https://linkedin.com/in/antoarm)
